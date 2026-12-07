@@ -75,7 +75,7 @@
 <script>
 (function(){
   var V = 1;
-  var PROJECTS = [{"t": "Urban Planning AI App", "c": "AI Product \u00b7 Web UI/UX", "h": "https://www.behance.net/gallery/239383377/Urban-Planning-AI-App-Web-UIUX", "img": "texw/p00.webp?v=2"}, {"t": "Control Tower Monitoring", "c": "Dashboard \u00b7 Logistics", "h": "https://www.behance.net/gallery/239502541/Control-Tower-monitoring", "img": "texw/p01.webp?v=2"}, {"t": "Finance App - Home Loan", "c": "Fintech \u00b7 Mobile UI/UX", "h": "https://www.behance.net/gallery/239380143/Finance-App-Home-Loan-UIUX", "img": "texw/p02.webp?v=2"}, {"t": "Port Authority Website", "c": "Web UI/UX \u00b7 Vizag Port domain", "h": "https://www.behance.net/gallery/239501207/Port-Authority-Website-UIUX-Design", "img": "texw/p03.webp?v=2"}, {"t": "AI Assistant Chat Interface", "c": "AI Product \u00b7 Conversational UI", "h": "https://www.behance.net/gallery/239323809/AI-Assistant-Chat-Interface-UI", "img": "texw/p04.webp?v=2"}, {"t": "TTNG Hotel Management", "c": "Dashboard \u00b7 Hospitality", "h": "https://www.behance.net/gallery/239441313/TTNG-Hotel-Management-Dashboard", "img": "texw/p05.webp?v=2"}, {"t": "AlphaRooms Holidays", "c": "Travel \u00b7 Website UI/UX", "h": "https://www.behance.net/gallery/239504691/AlphaRooms-Holidays-Website-UIUX-Design", "img": "texw/p06.webp?v=2"}, {"t": "MeterView Cloud", "c": "IoT \u00b7 Device Monitoring", "h": "https://www.behance.net/gallery/239311505/MeterView-Cloud-IoT-Device-Monitoring-UI", "img": "texw/p07.webp?v=2"}, {"t": "Luxury Interior Design Site", "c": "Web Design \u00b7 Real Estate", "h": "https://www.behance.net/gallery/239506997/Luxury-Interior-Design-Site", "img": "texw/p08.webp?v=2"}, {"t": "Logo Collection - 20+ Brands", "c": "Branding \u00b7 Identity", "h": "https://www.behance.net/gallery/239508335/Logo-Design-Collection-20-Brands", "img": "texw/p09.webp?v=2"}, {"t": "DashBasket - Quick Commerce", "c": "Mobile App - UI/UX Case Study", "h": "https://www.behance.net/gallery/258881245/DashBasket", "img": "texw/p10.webp?v=2"}];
+  var PROJECTS = [{"t": "Urban Planning AI App", "c": "AI Product \u00b7 Web UI/UX", "h": "https://www.behance.net/gallery/239383377/Urban-Planning-AI-App-Web-UIUX", "img": "texw/p00.webp?v=3"}, {"t": "Control Tower Monitoring", "c": "Dashboard \u00b7 Logistics", "h": "https://www.behance.net/gallery/239502541/Control-Tower-monitoring", "img": "texw/p01.webp?v=3"}, {"t": "Finance App - Home Loan", "c": "Fintech \u00b7 Mobile UI/UX", "h": "https://www.behance.net/gallery/239380143/Finance-App-Home-Loan-UIUX", "img": "texw/p02.webp?v=3"}, {"t": "Port Authority Website", "c": "Web UI/UX \u00b7 Vizag Port domain", "h": "https://www.behance.net/gallery/239501207/Port-Authority-Website-UIUX-Design", "img": "texw/p03.webp?v=3"}, {"t": "AI Assistant Chat Interface", "c": "AI Product \u00b7 Conversational UI", "h": "https://www.behance.net/gallery/239323809/AI-Assistant-Chat-Interface-UI", "img": "texw/p04.webp?v=3"}, {"t": "TTNG Hotel Management", "c": "Dashboard \u00b7 Hospitality", "h": "https://www.behance.net/gallery/239441313/TTNG-Hotel-Management-Dashboard", "img": "texw/p05.webp?v=3"}, {"t": "AlphaRooms Holidays", "c": "Travel \u00b7 Website UI/UX", "h": "https://www.behance.net/gallery/239504691/AlphaRooms-Holidays-Website-UIUX-Design", "img": "texw/p06.webp?v=3"}, {"t": "MeterView Cloud", "c": "IoT \u00b7 Device Monitoring", "h": "https://www.behance.net/gallery/239311505/MeterView-Cloud-IoT-Device-Monitoring-UI", "img": "texw/p07.webp?v=3"}, {"t": "Luxury Interior Design Site", "c": "Web Design \u00b7 Real Estate", "h": "https://www.behance.net/gallery/239506997/Luxury-Interior-Design-Site", "img": "texw/p08.webp?v=3"}, {"t": "Logo Collection - 20+ Brands", "c": "Branding \u00b7 Identity", "h": "https://www.behance.net/gallery/239508335/Logo-Design-Collection-20-Brands", "img": "texw/p09.webp?v=3"}, {"t": "DashBasket - Quick Commerce", "c": "Mobile App - UI/UX Case Study", "h": "https://www.behance.net/gallery/258881245/DashBasket", "img": "texw/p10.webp?v=3"}];
   var isMobile = matchMedia('(max-width:640px)').matches || ('ontouchstart' in window && innerWidth < 900);
 
   function buildFallback(){
@@ -187,7 +187,7 @@
   var loaded=0, panels=[];
   var panelOrder=[];
   rows.forEach(function(row,ri){
-    var spread = Math.PI*1.04;
+    var spread = Math.PI*0.82;
     for(var k=0;k<row.n;k++){
       var idx = ri===0? k : 6+k;
       if(idx>=PROJECTS.length) break;
@@ -272,7 +272,7 @@
     var px,py,pz,lx,ly,lz;
     if(t<0.32){
       var a=t/0.32, e=a*a*(3-2*a);
-      px=0; py=2.6-1.1*e; pz=12.8-5.8*e; lx=0; ly=1.7; lz=0;
+      px=0; py=2.6-1.1*e; pz=12.8-5.8*e; lx=0; ly=1.85; lz=0;
     } else if(t<0.78){
       var b=(t-0.32)/0.46, e2=b*b*(3-2*b);
       var sw=(e2-0.5)*Math.PI*0.86;
